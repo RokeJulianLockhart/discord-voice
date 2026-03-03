@@ -56,7 +56,7 @@
 	"homepage": "https://discord-voice.js.org",
 	"dependencies": {
 		"deepmerge-ts": "^4.2.1",
-		"serialize-javascript": "^6.0.0"
+		"serialize-javascript": "^7.0.4"
 	},
 	"devDependencies": {
 		"@babel/cli": "^7.21.5",
